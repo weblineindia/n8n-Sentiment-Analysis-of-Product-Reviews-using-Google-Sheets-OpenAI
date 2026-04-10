@@ -37,7 +37,7 @@ Outcome: Fast, clear view of overall customer perception, pain points, and posit
 - A Google Sheet with two columns: `Review` and `Sentiment`.  
 - **Google Sheets OAuth2 credentials** in n8n.  
 - **OpenAI API Key** (GPT-4o-mini or GPT-3.5).  
-- n8n instance with **LangChain + OpenAI nodes enabled**.  
+- [n8n account](https://n8n.partnerlinks.io/om1efg2qgvwi) with **LangChain + OpenAI nodes enabled**.  
 
 ---
 
